@@ -6,3 +6,10 @@ int main() {
     return 0;
 }
 
+// two operators can be 
+#include<stdio.h>
+int main() {
+    int X=Y=Z=158;
+    printf("%d",X+Y+Z);
+    return 0;
+}
