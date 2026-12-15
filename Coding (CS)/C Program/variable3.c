@@ -2,6 +2,6 @@
 #include<stdio.h>
 int myNum=23;
     myNum=60;
-    printf("%d\n", myNum);
+    printf("%d", myNum);
     return 0;
 }
