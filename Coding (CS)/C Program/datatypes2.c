@@ -5,7 +5,7 @@ int main() {
     char myText[]="Hello Shraddha";
     float myFloat=12E4; // Scientific notation for float
     int myheigt=32E4;
-    printf("%lf\n",myNum); // Corrected format specifier for double
+    printf("%.1lf\n",myNum); // Corrected format specifier for double
     printf("%s\n",myText);
     printf("%f\n",myFloat); // Format specifier for float
     printf("%d\n",myheigt); // Format specifier for int
