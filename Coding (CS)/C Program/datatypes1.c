@@ -2,6 +2,6 @@
 #include<stdio.h>
 int main() {
     double myNUM=19.90;
-    printf("lf",myNum);
+    printf("lf",myNUM);
 }
 
