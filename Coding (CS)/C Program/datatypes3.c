@@ -12,3 +12,4 @@ int main () {
     printf("%d\n",myheight);
     printf("%s\n",myweightText);
   return 0;
+}
