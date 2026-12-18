@@ -2,7 +2,9 @@
 #include<stdio.h>
 int main() {
     double myNum=19.90;
-    printf("lf",myNum);
+    char myText[]="Hello Shraddha";
+    printf("lf/n",myNum);
+    printf("%s",myText);
     return 0;
 }
 
