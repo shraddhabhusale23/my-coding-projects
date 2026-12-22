@@ -9,8 +9,7 @@ int main () {
     } elseif (age < 18) {
         printf("Teenager\n");
     }
-    {
-    else (age < 13) {
+    else (age <=13) {
         printf("Child\n");
     }
     return 0;
