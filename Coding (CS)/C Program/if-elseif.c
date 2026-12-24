@@ -6,10 +6,11 @@ int main () {
 
     if (age >= 18) {
         printf("Adult\n");
-    } elseif (age < 18) {
+    } 
+    else if (age < 18) {
         printf("Teenager\n");
     }
-    else (age <=13) {
+    else (age <=13); {
         printf("Child\n");
     }
     return 0;
