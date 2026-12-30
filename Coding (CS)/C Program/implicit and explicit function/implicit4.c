@@ -1,6 +1,6 @@
 #include<stdio.h>
 int main () {
     float result=5/2;
-    printf("%d",result);
+    printf("%f",result);
     return 0;
 }
