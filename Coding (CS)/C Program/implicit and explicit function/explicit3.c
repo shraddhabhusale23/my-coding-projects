@@ -4,6 +4,6 @@ int main() {
     int myScore=78;
     int myWeight=42;
     float result=(float) myScore/myWeight;
-    printf("%f',result");
+    printf("%.1f",result);
     return 0;
 }
